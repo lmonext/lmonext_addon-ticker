@@ -1,13 +1,13 @@
 {
     "name": "ticker",
     "display_name": "Newsticker",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "description": {
         "de": "Newsticker: zeigt einen scrollenden Lauftext (Laufband) oberhalb der Tabs auf der Liga-Seite - entweder ein frei eingegebener Text oder die letzten Ergebnisse dieser Liga als durchlaufende Liste. Nach der Aktivierung erscheint in den Liga-Einstellungen (Tab \"Anzeigen/Darstellung\") der Bereich \"Ticker\", um ihn pro Liga ein-/auszuschalten und zu konfigurieren. Enthält außerdem einen eigenständigen, extern einbettbaren Ticker (ticker.php, per PHP-include direkt oder per iframe über addon-run.php) für den Einbau auf beliebigen Seiten, mit Unterstützung für mehrere Ligen gleichzeitig - analog zum Newsticker-Addon des alten LMO4.",
         "en": "Newsticker: shows a scrolling marquee above the tabs on the league page - either free text or the league's recent results as a running list. After activation, the league settings (\"Display\" tab) show a \"Ticker\" section to enable/configure it per league. Also includes a standalone, externally embeddable ticker (ticker.php, via direct PHP-include or via iframe through addon-run.php) for embedding on any page, supporting multiple leagues at once - analogous to the old LMO4's newsticker addon."
     },
     "author": "Dietmar Kersting, Torsten Hofmann",
-    "homepage": "https://github.com/lmonext-org/lmonext_addon-ticker",
+    "homepage": "https://github.com/lmonext/lmonext_addon-ticker",
     "license": "GPL-3.0-only",
     "min_core_version": "1.9.5-beta",
     "type": "frontend",

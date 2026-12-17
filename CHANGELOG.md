@@ -12,6 +12,10 @@ nicht im Core - siehe Auszug aus der alten LMO4-Hilfe-Seite unten. Vorher
 (kurzzeitig) fest im Core integriert (siehe CHANGELOG.md des Hauptprojekts,
 Abschnitte src/Liga/RenderViewsTrait.php zu "renderTickerBlock").
 
+## Version 1.1.3
+
+- homepage in addon.json zeigt auf die umbenannte GitHub-Organisation (github.com/lmonext/...), damit der Update-Check im Addon-Manager Releases ohne Umweg über die alte Adresse findet (addon.json).
+
 ## Version 1.1.2
 
 - homepage in addon.json eingetragen (https://github.com/lmonext-org/lmonext_addon-ticker), damit der Update-Check im Addon-Manager das Addon findet (vorher leer = "kein GitHub-Repo").
